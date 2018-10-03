@@ -30,3 +30,9 @@
 - [Get Line user](https://github.com/wake/erukun-api/wiki/Line-User-API#get-lineuserline-user-id)
 - [Create Line user](https://github.com/wake/erukun-api/wiki/Line-User-API#post-lineuser)
 - [Update Line user](https://github.com/wake/erukun-api/wiki/Line-User-API#put-lineuserline-user-id)
+
+### [Line Group User API](https://github.com/wake/erukun-api/wiki/Line-Group-User-API)
+- [Get Line group users](https://github.com/wake/erukun-api/wiki/Line-Group-User-API#get-linegroupline-group-idusers)
+- [Get Line group user](https://github.com/wake/erukun-api/wiki/Line-Group-User-API#get-linegroupline-group-iduserline-user-id)
+- [Create Line group user](https://github.com/wake/erukun-api/wiki/Line-Group-User-API#post-linegroupline-group-iduser)
+- [Update Line group user](https://github.com/wake/erukun-api/wiki/Line-Group-User-API#put-linegroupline-group-iduserline-user-id)
