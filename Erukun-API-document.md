@@ -1,5 +1,3 @@
-Erukun API list
-
 ### Normal success response
 
 ```
