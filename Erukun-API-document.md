@@ -24,3 +24,9 @@
 - [Get Line group](https://github.com/wake/erukun-api/wiki/Line-Group-API#get-linegroupline-group-id)
 - [Create Line group](https://github.com/wake/erukun-api/wiki/Line-Group-API#post-linegroup)
 - [Update Line group](https://github.com/wake/erukun-api/wiki/Line-Group-API#put-linegroupline-group-id)
+
+### [Line User API](https://github.com/wake/erukun-api/wiki/Line-User-API)
+- [Get Line users](https://github.com/wake/erukun-api/wiki/Line-User-API#get-lineusers)
+- [Get Line user](https://github.com/wake/erukun-api/wiki/Line-User-API#get-lineuserline-user-id)
+- [Create Line user](https://github.com/wake/erukun-api/wiki/Line-User-API#post-lineuser)
+- [Update Line user](https://github.com/wake/erukun-api/wiki/Line-User-API#put-lineuserline-user-id)
