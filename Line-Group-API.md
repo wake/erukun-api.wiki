@@ -1,5 +1,3 @@
-# Line Group API
-
 ## GET `/line/groups`
 
 Get line group list
