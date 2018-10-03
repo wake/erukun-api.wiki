@@ -24,6 +24,32 @@ Get line group list
 }
 ```
 
+## GET `/line/group/{line-group-id}`
+
+Get line group
+
+### Request
+
+### Response
+
+```
+{
+  "state": {
+    "code": 1,
+    "message": ""
+  },
+  "result": [
+    {
+      "id": "1",
+      "groupId": "line-group-id",
+      "groupName": "Group name",
+      "groupDesc": "Group description,
+      "createdate": "2018-01-01 00:00:00"
+    }
+  ]
+}
+```
+
 ## POST `/line/group`
 
 Create line group
