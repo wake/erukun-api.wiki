@@ -115,7 +115,7 @@ Update line group user.
 
 ## DELETE `/line/group/{line-group-id}/user/{line-user-id}`
 
-Remove user from the group (will not cause user deletion).
+Remove user from the group (will not cause user deletion). This will also remove all issues opened by the user and clear all assignees of the user.
 
 ### Request
 
