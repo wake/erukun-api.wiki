@@ -113,3 +113,20 @@ Update line group
 }
 ```
 
+## DELETE `/line/group/{line-group-id}`
+
+Delete line group
+
+### Request
+
+### Response
+
+```
+{
+  "state": {
+    "code": 1,
+    "message": ""
+  },
+  "result": null
+}
+```
