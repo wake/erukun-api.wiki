@@ -112,3 +112,21 @@ Update line group user
   }
 }
 ```
+
+## DELETE `/line/group/{line-group-id}/user/{line-user-id}`
+
+Delete line group user
+
+### Request
+
+### Response
+
+```
+{
+  "state": {
+    "code": 1,
+    "message": ""
+  },
+  "result": null
+}
+```
