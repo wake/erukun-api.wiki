@@ -112,3 +112,21 @@ Update line user
   }
 }
 ```
+
+## DELETE `/line/user/{line-user-id}`
+
+Delete line user
+
+### Request
+
+### Response
+
+```
+{
+  "state": {
+    "code": 1,
+    "message": ""
+  },
+  "result": null
+}
+```
