@@ -6,7 +6,7 @@
     code: 1,
     message: ''
   },
-  result: {} or []
+  result: {} or [] or null
 }
 ```
 
