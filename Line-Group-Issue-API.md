@@ -61,7 +61,7 @@
 
 ## GET `/line/group/{line-group-id}/issues`
 
-Get line group issue list
+Get line group issue list.
 
 ### Request
 
@@ -90,7 +90,7 @@ Get line group issue list
 
 ## GET `/line/group/{line-group-id}/issue/{issue-id}`
 
-Get line group issue
+Get line group issue.
 
 ### Request
 
@@ -119,7 +119,7 @@ Get line group issue
 
 ## POST `/line/group/{line-group-id}/issue`
 
-Create line group issue
+Create line group issue.
 
 ### Request
 
@@ -160,7 +160,7 @@ Create line group issue
 
 ## PUT `/line/group/{line-group-id}/issue/{issue-id}`
 
-Update line group issue
+Update line group issue.
 
 ### Request
 
@@ -200,7 +200,7 @@ Update line group issue
 
 ## PUT `/line/group/{line-group-id}/issue/{issue-id}/check`
 
-Check line group issue
+Check line group issue.
 
 ### Request
 
@@ -227,7 +227,7 @@ Check line group issue
 
 ## PUT `/line/group/{line-group-id}/issue/{issue-id}/uncheck`
 
-Unheck line group issue
+Unheck line group issue.
 
 ### Request
 
@@ -254,7 +254,7 @@ Unheck line group issue
 
 ## DELETE `/line/group/{line-group-id}/issue/{issue-id}`
 
-Delete line group issue
+Delete line group issue.
 
 ### Request
 
