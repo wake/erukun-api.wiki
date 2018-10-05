@@ -1,6 +1,6 @@
 ## GET `/line/users`
 
-Get line user list
+Get line user list.
 
 ### Request
 
@@ -26,7 +26,7 @@ Get line user list
 
 ## GET `/line/user/{line-user-id}`
 
-Get line user
+Get line user.
 
 ### Request
 
@@ -52,7 +52,7 @@ Get line user
 
 ## POST `/line/user`
 
-Create line user
+Create line user.
 
 ### Request
 
@@ -84,7 +84,7 @@ Create line user
 
 ## PUT `/line/user/{line-user-id}`
 
-Update line user
+Update line user.
 
 ### Request
 
@@ -115,7 +115,7 @@ Update line user
 
 ## DELETE `/line/user/{line-user-id}`
 
-Delete line user
+Delete line user, will remove all issues opened by the user, clear all assignees of the user and remove from all line groups.
 
 ### Request
 
