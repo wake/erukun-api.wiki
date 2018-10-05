@@ -251,3 +251,21 @@ Unheck line group issue
   }
 }
 ```
+
+## DELETE `/line/group/{line-group-id}/issue/{issue-id}`
+
+Delete line group issue
+
+### Request
+
+### Response
+
+```
+{
+  "state": {
+    "code": 1,
+    "message": ""
+  },
+  "result": null
+}
+```
