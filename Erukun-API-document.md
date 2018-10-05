@@ -24,18 +24,21 @@
 - [Get Line group](https://github.com/wake/erukun-api/wiki/Line-Group-API#get-linegroupline-group-id)
 - [Create Line group](https://github.com/wake/erukun-api/wiki/Line-Group-API#post-linegroup)
 - [Update Line group](https://github.com/wake/erukun-api/wiki/Line-Group-API#put-linegroupline-group-id)
+- [Delete Line group](https://github.com/wake/erukun-api/wiki/Line-Group-API#delete-linegroupline-group-id)
 
 ### [Line User API](https://github.com/wake/erukun-api/wiki/Line-User-API)
 - [Get Line users](https://github.com/wake/erukun-api/wiki/Line-User-API#get-lineusers)
 - [Get Line user](https://github.com/wake/erukun-api/wiki/Line-User-API#get-lineuserline-user-id)
 - [Create Line user](https://github.com/wake/erukun-api/wiki/Line-User-API#post-lineuser)
 - [Update Line user](https://github.com/wake/erukun-api/wiki/Line-User-API#put-lineuserline-user-id)
+- [Delete Line user](https://github.com/wake/erukun-api/wiki/Line-User-API#put-lineuserline-user-id)
 
 ### [Line Group User API](https://github.com/wake/erukun-api/wiki/Line-Group-User-API)
 - [Get Line group users](https://github.com/wake/erukun-api/wiki/Line-Group-User-API#get-linegroupline-group-idusers)
 - [Get Line group user](https://github.com/wake/erukun-api/wiki/Line-Group-User-API#get-linegroupline-group-iduserline-user-id)
 - [Create Line group user](https://github.com/wake/erukun-api/wiki/Line-Group-User-API#post-linegroupline-group-iduser)
 - [Update Line group user](https://github.com/wake/erukun-api/wiki/Line-Group-User-API#put-linegroupline-group-iduserline-user-id)
+- [Delete Line group user](https://github.com/wake/erukun-api/wiki/Line-Group-User-API#delete-linegroupline-group-iduserline-user-id)
 
 ### [Line Group Issue API](https://github.com/wake/erukun-api/wiki/Line-Group-Issue-API)
 - [Get Line group issues](https://github.com/wake/erukun-api/wiki/Line-Group-Issue-API#get-linegroupline-group-idissues)
@@ -44,3 +47,4 @@
 - [Update Line group issue](https://github.com/wake/erukun-api/wiki/Line-Group-Issue-API#put-linegroupline-group-idissueissue-id)
 - [Check Line group issue](https://github.com/wake/erukun-api/wiki/Line-Group-Issue-API#put-linegroupline-group-idissueissue-idcheck)
 - [Unckeck Line group issue](https://github.com/wake/erukun-api/wiki/Line-Group-Issue-API#put-linegroupline-group-idissueissue-iduncheck)
+- [Delete Line group issue](https://github.com/wake/erukun-api/wiki/Line-Group-Issue-API#delete-linegroupline-group-idissueissue-id)
