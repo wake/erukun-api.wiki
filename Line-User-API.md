@@ -115,7 +115,7 @@ Update line user.
 
 ## DELETE `/line/user/{line-user-id}`
 
-Delete line user, will remove all issues opened by the user, clear all assignees of the user and remove from all line groups.
+Delete line user. This will remove user from all line groups, remove all issues opened by the user, clear all assignees of the user.
 
 ### Request
 
