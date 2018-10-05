@@ -1,6 +1,6 @@
 ## GET `/line/groups`
 
-Get line group list
+Get line group list.
 
 ### Request
 
@@ -26,7 +26,7 @@ Get line group list
 
 ## GET `/line/group/{line-group-id}`
 
-Get line group
+Get line group.
 
 ### Request
 
@@ -52,7 +52,7 @@ Get line group
 
 ## POST `/line/group`
 
-Create line group
+Create line group.
 
 ### Request
 
@@ -84,7 +84,7 @@ Create line group
 
 ## PUT `/line/group/{line-group-id}`
 
-Update line group
+Update line group.
 
 ### Request
 
@@ -115,7 +115,7 @@ Update line group
 
 ## DELETE `/line/group/{line-group-id}`
 
-Delete line group
+Delete line group, group issues and remove all users from the group.
 
 ### Request
 
