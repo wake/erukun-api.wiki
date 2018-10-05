@@ -1,6 +1,6 @@
 ## GET `/line/group/{line-group-id}/users`
 
-Get line group user list
+Get line group user list.
 
 ### Request
 
@@ -26,7 +26,7 @@ Get line group user list
 
 ## GET `/line/group/{line-group-id}/user/{line-user-id}`
 
-Get line group user
+Get line group user.
 
 ### Request
 
@@ -52,7 +52,7 @@ Get line group user
 
 ## POST `/line/group/{line-group-id}/user`
 
-Create line group user
+Create line group user.
 
 ### Request
 
@@ -84,7 +84,7 @@ Create line group user
 
 ## PUT `/line/group/{line-group-id}/user/{line-user-id}`
 
-Update line group user
+Update line group user.
 
 ### Request
 
@@ -115,7 +115,7 @@ Update line group user
 
 ## DELETE `/line/group/{line-group-id}/user/{line-user-id}`
 
-Delete line group user
+Remove user from the group (will not cause user deletion).
 
 ### Request
 
