@@ -38,15 +38,13 @@ Get line user.
     "code": 1,
     "message": ""
   },
-  "result": [
-    {
-      "id": "1",
-      "userId": "line-user-id",
-      "userName": "line-user-name",
-      "userAvatar": "line-user-avatar-url",
-      "createdate": "2018-01-01 00:00:00"
-    }
-  ]
+  "result": {
+    "id": "1",
+    "userId": "line-user-id",
+    "userName": "line-user-name",
+    "userAvatar": "line-user-avatar-url",
+    "createdate": "2018-01-01 00:00:00"
+  }
 }
 ```
 
