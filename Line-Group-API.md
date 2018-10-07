@@ -38,15 +38,13 @@ Get line group.
     "code": 1,
     "message": ""
   },
-  "result": [
-    {
-      "id": "1",
-      "groupId": "line-group-id",
-      "groupName": "Group name",
-      "groupDesc": "Group description,
-      "createdate": "2018-01-01 00:00:00"
-    }
-  ]
+  "result": {
+    "id": "1",
+    "groupId": "line-group-id",
+    "groupName": "Group name",
+    "groupDesc": "Group description,
+    "createdate": "2018-01-01 00:00:00"
+  }
 }
 ```
 
