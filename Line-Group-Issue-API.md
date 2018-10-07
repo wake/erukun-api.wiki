@@ -104,19 +104,17 @@ Get line group issue.
     "code": 1,
     "message": ""
   },
-  "result": [
-    {
-      "id": "1",
-      "group": {...}, // or null
-      "opener": {...}, // or null
-      "assignee": {...}, // or null
-      "title": "Issue title",
-      "desc": "Issue description",
-      "status": 0, // 0: uncheck, 1: checked
-      "duedate": "2018-01-01 00:00:00", // or null
-      "createdate": "2018-01-01 00:00:00"
-    }
-  ]
+  "result": {
+    "id": "1",
+    "group": {...}, // or null
+    "opener": {...}, // or null
+    "assignee": {...}, // or null
+    "title": "Issue title",
+    "desc": "Issue description",
+    "status": 0, // 0: uncheck, 1: checked
+    "duedate": "2018-01-01 00:00:00", // or null
+    "createdate": "2018-01-01 00:00:00"
+  }
 }
 ```
 
