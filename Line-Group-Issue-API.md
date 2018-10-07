@@ -50,6 +50,7 @@
   // ----------------------------
 
   "title": "Issue title",
+  "desc": "Issue description",
 
   "status": 0, // 0: uncheck, 1: checked
 
@@ -80,6 +81,7 @@ Get line group issue list.
       "opener": {...}, // or null
       "assignee": {...}, // or null
       "title": "Issue title",
+      "desc": "Issue description",
       "status": 0, // 0: uncheck, 1: checked
       "duedate": "2018-01-01 00:00:00", // or null
       "createdate": "2018-01-01 00:00:00"
@@ -109,6 +111,7 @@ Get line group issue.
       "opener": {...}, // or null
       "assignee": {...}, // or null
       "title": "Issue title",
+      "desc": "Issue description",
       "status": 0, // 0: uncheck, 1: checked
       "duedate": "2018-01-01 00:00:00", // or null
       "createdate": "2018-01-01 00:00:00"
@@ -133,6 +136,7 @@ Create line group issue.
   // Optional
 
   "assigneeId": "line-user-id",
+  "desc": "Issue description",
   "duedate": "2018-01-01 00:00:00"
 }
 ```
@@ -151,6 +155,7 @@ Create line group issue.
     "opener": {...}, // or null
     "assignee": {...}, // or null
     "title": "Issue title",
+    "desc": "Issue description",
     "status": 0, // 0: uncheck, 1: checked
     "duedate": "2018-01-01 00:00:00", // or null
     "createdate": "2018-01-01 00:00:00"
@@ -168,6 +173,9 @@ Update line group issue.
 {
   "title": "Issue title",
   // Optional, can't be an empty string
+
+  "desc": "Issue description",
+  // Optional
 
   "assigneeId": "line-user-id" or null,
   // Optional, set null to remove field value
@@ -191,6 +199,7 @@ Update line group issue.
     "opener": {...}, // or null
     "assignee": {...}, // or null
     "title": "Issue title",
+    "desc": "Issue description",
     "status": 0, // 0: uncheck, 1: checked
     "duedate": "2018-01-01 00:00:00", // or null
     "createdate": "2018-01-01 00:00:00"
@@ -218,6 +227,7 @@ Check line group issue.
     "opener": {...}, // or null
     "assignee": {...}, // or null
     "title": "Issue title",
+    "desc": "Issue description",
     "status": 1, // 0: uncheck, 1: checked
     "duedate": "2018-01-01 00:00:00", // or null
     "createdate": "2018-01-01 00:00:00"
@@ -245,6 +255,7 @@ Unheck line group issue.
     "opener": {...}, // or null
     "assignee": {...}, // or null
     "title": "Issue title",
+    "desc": "Issue description",
     "status": 0, // 0: uncheck, 1: checked
     "duedate": "2018-01-01 00:00:00", // or null
     "createdate": "2018-01-01 00:00:00"
