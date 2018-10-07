@@ -52,3 +52,12 @@
 ### [Line User Group API](https://github.com/wake/erukun-api/wiki/Line-User-Group-API)
 - [Get Line user groups](https://github.com/wake/erukun-api/wiki/Line-User-Group-API#get-lineuserline-user-idgroups)
 - [Get Line user group](https://github.com/wake/erukun-api/wiki/Line-User-Group-API#get-lineuserline-user-idgroupline-group-id)
+
+### [Line User Issue API](https://github.com/wake/erukun-api/wiki/Line-User-Issue-API)
+- [Get Line user issues](https://github.com/wake/erukun-api/wiki/Line-User-Issue-API#get-lineuserline-user-idissues)
+- [Get Line user issue](https://github.com/wake/erukun-api/wiki/Line-User-Issue-API#get-lineuserline-user-idissueissue-id)
+- [Update Line user issue](https://github.com/wake/erukun-api/wiki/Line-User-Issue-API#put-lineuserline-user-idissueissue-id)
+- [Check Line group issue](https://github.com/wake/erukun-api/wiki/Line-User-Issue-API#put-lineuserline-user-idissueissue-idcheck)
+- [Unckeck Line group issue](https://github.com/wake/erukun-api/wiki/Line-User-Issue-API#put-lineuserline-user-idissueissue-iduncheck)
+- [Delete Line group issue](https://github.com/wake/erukun-api/wiki/Line-User-Issue-API#delete-lineuserline-user-idissueissue-id)
+
