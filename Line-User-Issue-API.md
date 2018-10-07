@@ -126,7 +126,9 @@ Get user issue, only allowed:
 
 ## PUT `/line/user/{line-user-id}/issue/{issue-id}`
 
-Update issue opened by the user.
+Update user issue, only allowed:
+
+- Issue opened by the user
 
 ### Request
 
